@@ -1,0 +1,36 @@
+.zake-backup .zake-card {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 6px;
+	padding: 20px;
+	margin: 16px 0;
+	max-width: 800px;
+}
+.zake-backup .zake-bar {
+	background: #e2e4e7;
+	border-radius: 10px;
+	height: 18px;
+	overflow: hidden;
+	margin: 12px 0 6px;
+}
+.zake-backup #zake-bar-fill {
+	background: linear-gradient(90deg, #2271b1, #135e96);
+	height: 100%;
+	width: 0;
+	transition: width .3s;
+}
+.zake-backup .zake-upsell {
+	border-left: 4px solid #d63638;
+}
+.zake-backup .zake-badge {
+	background: #d63638;
+	color: #fff;
+	font-size: 11px;
+	padding: 2px 8px;
+	border-radius: 10px;
+	vertical-align: middle;
+}
+.zake-backup .zake-delete {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}

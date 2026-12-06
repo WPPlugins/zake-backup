@@ -1,0 +1,181 @@
+# Copyright (C) 2026 Zake
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-02T13:09:19+00:00\n"
+"Project-Id-Version: Zake Backup – One-Click Site Backup 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zake-backup\n"
+"X-Domain: zake-backup\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: zake-backup.php:3
+msgid "Zake Backup – One-Click Site Backup"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: zake-backup.php:4
+msgid "https://zake.pro/zake-backup"
+msgstr ""
+
+#. Description of the plugin
+#: zake-backup.php:5
+msgid "Back up your entire WordPress site (files + database) in one click. ZIP + SQL export, downloadable locally."
+msgstr ""
+
+#. Author of the plugin
+#: zake-backup.php:9
+msgid "Zake"
+msgstr ""
+
+#. Author URI of the plugin
+#: zake-backup.php:10
+msgid "https://zake.pro"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:42
+#: includes/class-zake-backup-admin.php:115
+msgid "Initializing…"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:43
+msgid "Error: "
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:44
+msgid "Retry"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:45
+msgid "Database exported. Scanning files…"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:46
+msgid "Network error"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:47
+msgid "Backup in progress…"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:48
+msgid "Could not start backup"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:49
+msgid "Permanently delete this backup?"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:50
+msgid "Exporting database…"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:51
+msgid "Compressing files…"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:52
+msgid "Done!"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:60
+msgid "Permission denied"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:110
+msgid "Create a backup"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:111
+msgid "Full backup: WordPress files + database, in a downloadable ZIP archive."
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:112
+msgid "Start backup"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:121
+msgid "Upgrade to Zake Backup Pro"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:123
+msgid "Unlimited backup size"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:124
+msgid "Migration to a new domain / host (automatic URL replacement)"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:125
+msgid "One-click restore + standalone restore.php script"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:126
+msgid "Multisite support"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:127
+msgid "Folder/table exclusions"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:129
+msgid "Buy — one-time payment"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:134
+msgid "Existing backups"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:136
+msgid "No backups yet."
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:139
+msgid "File"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:139
+msgid "Date"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:139
+msgid "Size"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:139
+msgid "Actions"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:147
+msgid "Download"
+msgstr ""
+
+#: includes/class-zake-backup-admin.php:148
+msgid "Delete"
+msgstr ""
+
+#: includes/class-zake-backup-core.php:115
+#: includes/class-zake-backup-core.php:178
+#: includes/class-zake-backup-core.php:217
+msgid "Backup job not found"
+msgstr ""
+
+#: includes/class-zake-backup-core.php:221
+msgid "The PHP ZipArchive extension is required."
+msgstr ""
+
+#: includes/class-zake-backup-core.php:226
+msgid "Could not create the ZIP archive."
+msgstr ""
+
+#. translators: %s: size limit
+#: includes/class-zake-backup-core.php:269
+#, php-format
+msgid "Your site exceeds the free limit of %s. <a href=\"https://zake.pro/zake-backup-pro\" target=\"_blank\">Upgrade to Zake Backup Pro</a> for unlimited backups."
+msgstr ""
